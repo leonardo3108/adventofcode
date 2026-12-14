@@ -20,3 +20,5 @@ See the [main README](../README.md) for the other years.
 
 ## Puzzles
 
+* [Day 1](./day-01.py) ⭐
+
