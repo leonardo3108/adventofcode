@@ -11,13 +11,10 @@ import re
 import sys
 import urllib.request
 
-USER_AGENT = "github.com/leonardo3108/adventofcode personal solver"
-
 
 def fetch(year, day):
     url = f"https://adventofcode.com/{year}/day/{day}"
-    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(request) as response:
+    with urllib.request.urlopen(url) as response:
         page = response.read().decode("utf-8")
 
     articles = re.findall(r"<article.*?</article>", page, re.S)
