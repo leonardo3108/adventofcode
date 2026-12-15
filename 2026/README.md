@@ -22,5 +22,5 @@ See the [main README](../README.md) for the other years.
 
 * [Day 1](./day-01.py) ⭐⭐
 * [Day 2](./day-02.py) ⭐⭐
-* [Day 3](./day-03.py) ⭐
+* [Day 3](./day-03.py) ⭐⭐
 
